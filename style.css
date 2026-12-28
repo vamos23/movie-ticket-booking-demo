@@ -1,0 +1,25 @@
+:root { --main: #8c1c3a; --hall: #1d1a24; --gold: #ffc94d; --ink: #211d29; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 17px/1.45 "Segoe UI", system-ui, sans-serif; color: var(--ink); background: #eceaf0; }
+
+header { background: var(--main); color: #fff; padding: 24px max(20px, calc(50% - 400px)) 30px; }
+.top { display: flex; justify-content: space-between; gap: 16px; font-weight: 600; }
+h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.02em; margin: 30px 0 18px; text-wrap: balance; }
+#message { background: #fff; color: var(--ink); display: inline-block; padding: 9px 15px; border-radius: 8px; font-weight: 600; }
+#message.refused { background: #ffd9d4; color: #7c1710; }
+
+main { max-width: 800px; margin: 28px auto 20px; background: var(--hall); border-radius: 16px; padding: 28px clamp(14px, 6vw, 80px) 24px; }
+.screen { color: var(--ink); background: #fff; text-align: center; font-weight: 600; padding: 5px; border-radius: 50% 50% 6px 6px / 16px 16px 6px 6px; box-shadow: 0 14px 44px rgba(255, 255, 255, .28); margin-bottom: 44px; }
+#hall { display: grid; grid-template-columns: repeat(4, 1fr) clamp(4px, 2vw, 20px) repeat(4, 1fr); gap: clamp(6px, 1.4vw, 12px); }
+#hall button:nth-child(8n + 5) { grid-column: 6; }
+button { font: inherit; font-size: clamp(13px, 2.4vw, 16px); font-weight: 600; height: 46px; padding: 0; border: 0; border-radius: 10px 10px 5px 5px; background: #fff; color: var(--ink); cursor: pointer; }
+button:hover:enabled { background: #dcd7e4; }
+button[aria-pressed="true"], button[aria-pressed="true"]:hover:enabled { background: var(--gold); }
+button:disabled { background: #453f50; color: #bdb6c8; cursor: not-allowed; }
+button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.key { list-style: none; padding: 0; display: flex; justify-content: center; gap: 24px; color: #fff; margin-top: 26px; font-size: 16px; }
+.key li { display: flex; align-items: center; gap: 8px; }
+.key i { width: 18px; height: 18px; border-radius: 5px 5px 3px 3px; background: #fff; }
+.key .yours { background: var(--gold); }
+.key .taken { background: #453f50; outline: 1px solid #8b8398; }
+footer { max-width: 800px; margin: 0 auto 30px; padding: 0 20px; color: #554e61; }
