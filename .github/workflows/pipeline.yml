@@ -30,6 +30,10 @@ jobs:
         run: |
           mkdir site
           cp index.html style.css app.js rules.js settings.js site/
+      - name: Build the website folder
+        run: |
+          mkdir site
+          cp index.html style.css app.js rules.js settings.js site/
 
       - name: Pack the website
         if: github.event_name == 'push'
