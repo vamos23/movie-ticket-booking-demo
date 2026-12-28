@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const { canBook } = require('./site/rules.js');
-const { SETTINGS } = require('./site/settings.js');
+const { canBook } = require('.rules.js');
+const { SETTINGS } = require('.settings.js');
 
 test('six tickets are allowed', () => {
   assert.strictEqual(canBook(6, SETTINGS.maxTickets), true);
